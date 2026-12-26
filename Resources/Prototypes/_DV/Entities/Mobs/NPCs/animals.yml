@@ -8,7 +8,7 @@
     name: ghost-role-information-whimperlet-name
     description: ghost-role-information-whimperlet-description
   - type: Speech
-    allowedEmotes: 'Whine' # Dusk Change: Only whines
+    allowedEmotes: 'Whine' # Dusk Change: Whimperlet only whines, no meow as we dont have it
     speechSounds: Wawa # Dusk Change: Wawa sounds for maximum cuteness aggresion 
   - type: Vocal
     sounds:

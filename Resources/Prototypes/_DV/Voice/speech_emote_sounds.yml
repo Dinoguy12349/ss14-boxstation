@@ -184,6 +184,7 @@
     variation: 0.075
   sound:
     path: /Audio/_Moffstation/Voice/Avali/avali_cry.ogg # Dusk change: Swaps kitsune for avali cry
-  sounds:
-    CatMeows:
-      collection: CatMeows
+  # Dusk Change: Whimperlet only whines
+  # sounds:
+  #   Mews:
+  #     collection: FelinidMews
