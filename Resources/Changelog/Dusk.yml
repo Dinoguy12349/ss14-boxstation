@@ -3006,4 +3006,11 @@
   id: 317
   time: '2026-12-26T03:12:01.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/500
+- author: Dinoguy12349
+  changes:
+  - message: Fixed cognizine not working on IPCs
+    type: Fix
+  id: 318
+  time: '2026-12-26T20:45:08.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/503
 Order: -1
